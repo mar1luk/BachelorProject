@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3da0ec6d484a5b7419643ad64fd8055b, type: 3}
+  m_Name: VirgoHero03
+  m_EditorClassIdentifier: Assembly-CSharp::Cards.CardSO
+  card_id: 56
+  card_name: Lumelia
+  normal_description: Other players cannot use hero abilities.
+  effect_description: 
+  normal_min_value: 10
+  upgraded_min_value: 8
+  type: 1
+  element: 3
+  sign: 5
+  model: {fileID: 3888740985705773154, guid: 2ecd2cfb0d441aa4d83e9f28db17b520, type: 3}
+  ability_type: 19

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3da0ec6d484a5b7419643ad64fd8055b, type: 3}
+  m_Name: AquariusHero01
+  m_EditorClassIdentifier: Assembly-CSharp::Card
+  card_id: 21
+  card_name: Aqualis
+  normal_description: Draw a card from deck.
+  effect_description: 
+  normal_min_value: 6
+  upgraded_min_value: 3
+  type: 1
+  element: 4
+  sign: 10
+  model: {fileID: 356201142355683165, guid: 9544520997a56b346ad613d2ec655699, type: 3}
+  ability_type: 1

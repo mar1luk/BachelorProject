@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3da0ec6d484a5b7419643ad64fd8055b, type: 3}
+  m_Name: CapricornusHero03
+  m_EditorClassIdentifier: Assembly-CSharp::Cards.CardSO
+  card_id: 32
+  card_name: Caprathos
+  normal_description: Take enemy hero card into your hand.
+  effect_description: 
+  normal_min_value: 7
+  upgraded_min_value: 6
+  type: 1
+  element: 3
+  sign: 9
+  model: {fileID: 5516025091589762676, guid: 7dda040e57468ed4f921b08a88c1a681, type: 3}
+  ability_type: 11

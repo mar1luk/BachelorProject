@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3da0ec6d484a5b7419643ad64fd8055b, type: 3}
+  m_Name: AriesHero02
+  m_EditorClassIdentifier: Assembly-CSharp::Cards.CardSO
+  card_id: 25
+  card_name: Arkon
+  normal_description: Other players cannot bring fire hero into their area.
+  effect_description: 
+  normal_min_value: 10
+  upgraded_min_value: 7
+  type: 1
+  element: 1
+  sign: 0
+  model: {fileID: 6915361205339656531, guid: 639e983d56eeb0c46993d4ca93fdfc31, type: 3}
+  ability_type: 8

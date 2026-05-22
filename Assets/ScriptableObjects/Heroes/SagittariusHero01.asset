@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3da0ec6d484a5b7419643ad64fd8055b, type: 3}
+  m_Name: SagittariusHero01
+  m_EditorClassIdentifier: Assembly-CSharp::Card
+  card_id: 45
+  card_name: Sagittar
+  normal_description: Destroy an enemy hero card.
+  effect_description: 
+  normal_min_value: 9
+  upgraded_min_value: 7
+  type: 1
+  element: 1
+  sign: 8
+  model: {fileID: 409275977937798432, guid: 58a9f711a407ec14c870fcf40e2037de, type: 3}
+  ability_type: 13

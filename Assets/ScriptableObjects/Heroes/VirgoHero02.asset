@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3da0ec6d484a5b7419643ad64fd8055b, type: 3}
+  m_Name: VirgoHero02
+  m_EditorClassIdentifier: Assembly-CSharp::Cards.CardSO
+  card_id: 55
+  card_name: Puriana
+  normal_description: 'Bring another hero into your area (without using his ability). '
+  effect_description: 
+  normal_min_value: 8
+  upgraded_min_value: 7
+  type: 1
+  element: 3
+  sign: 5
+  model: {fileID: 2380397619707056560, guid: bbc247d9df94b4c438b5c80bb055903b, type: 3}
+  ability_type: 9

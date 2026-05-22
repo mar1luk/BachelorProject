@@ -1,0 +1,43 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Game.uss?fileID=7433441132597879392&amp;guid=5fa741fcd208a0546ade40fadfe6854d&amp;type=3#Game"/>
+    <ui:VisualElement name="WinnerMenu" style="flex-grow: 1; display: none;">
+        <ui:Label text="Label" name="WinnerLabel" style="position: relative; top: 35%; left: 0%; font-size: 40px; width: 450px; height: 80px; align-self: center; align-content: center; justify-content: center; align-items: center; -unity-text-align: middle-center; white-space: pre-wrap;"/>
+        <ui:Button text="Return to main menu." name="ReturnToMainMenuButton" style="top: 41%; left: 0%; width: 300px; align-items: center; justify-content: center; align-self: center; align-content: center; height: 70px;"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="PauseMenu" style="flex-grow: 1; display: none;">
+        <ui:Button text="Resume game" name="ResumeButton" style="align-items: center; align-self: center; justify-content: center; align-content: center; width: 250px; height: 60px; position: absolute; top: 415px; font-size: 30px;"/>
+        <ui:Button text="End game [only host]" name="TerminateGame" style="position: absolute; top: 550px; align-items: center; align-self: center; justify-content: center; align-content: center; width: 350px; height: 60px; font-size: 30px;"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="root" style="flex-grow: 1;">
+        <ui:VisualElement name="SharedElements" class="shared_elements" style="flex-grow: 1;">
+            <ui:Button text="Deck" name="Deck" class="deck"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="PlayerSlot01" class="slots" style="flex-grow: 1; left: 50%; bottom: 16px; translate: -50% 0%;">
+            <ui:Label text="Label" name="Nickname01"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="PlayerSlot02" class="slots" style="flex-grow: 1; top: 16px; left: 15%; translate: -50% 0%;">
+            <ui:Label text="Label" name="Nickname02"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="PlayerSlot03" class="slots" style="flex-grow: 1; top: 16px; left: 50%; translate: -50% 0%;">
+            <ui:Label text="Label" name="Nickname03"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="PlayerSlot04" class="slots" style="flex-grow: 1; top: 16px; left: 85%; translate: -50% 0%;">
+            <ui:Label text="Label" name="Nickname04"/>
+        </ui:VisualElement>
+        <ui:Label text="" name="TurnLabel" style="position: absolute; -unity-font-style: bold; font-size: 27px; color: rgb(0, 0, 0); top: 904px; left: 1490px; -unity-text-align: upper-center; width: 385px; height: 30px;"/>
+        <ui:Label text="" name="PhaseLabel" style="position: absolute; -unity-font-style: bold; font-size: 27px; top: 985px; left: 1490px; color: rgb(0, 0, 0); width: 385px; -unity-text-align: upper-center; height: 30px;"/>
+        <ui:Label text="PHASE:" name="PhaseLabelStatic" style="position: absolute; top: 954px; left: 1560px; -unity-font-style: bold; font-size: 30px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 240px; height: 30px;"/>
+        <ui:Label text="CURRENT TURN:" name="TurnLabelStatic" style="position: absolute; top: 872px; left: 1560px; -unity-font-style: bold; font-size: 30px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 240px; height: 30px;"/>
+        <ui:Label text="LAST THROW:" name="LASTTHROWTEXT" style="position: absolute; top: 875px; left: 40px; -unity-font-style: bold; font-size: 25px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 160px; height: 20px;"/>
+        <ui:Label text="Player:" name="PlayerStatic" style="position: absolute; top: 910px; left: 70px; -unity-font-style: bold; font-size: 23px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 160px; height: 20px;"/>
+        <ui:Label text="Label" name="RollingPlayer" style="position: absolute; top: 910px; left: 205px; -unity-font-style: bold; font-size: 23px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 200px; height: 20px;"/>
+        <ui:Label text="Card:" name="CardStatic" style="position: absolute; top: 952px; left: 70px; -unity-font-style: bold; font-size: 23px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 160px; height: 20px;"/>
+        <ui:Label text="Label" name="Card" style="position: absolute; top: 952px; left: 205px; -unity-font-style: bold; font-size: 23px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 200px; height: 20px;"/>
+        <ui:Label name="FirstDice" style="position: absolute; top: 786px; left: 141px; -unity-font-style: bold; font-size: 40px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 53px; height: 53px;"/>
+        <ui:Label name="SecondDice" style="position: absolute; top: 786px; left: 276px; -unity-font-style: bold; font-size: 40px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 53px; height: 53px;"/>
+        <ui:Label text="Result:" name="ResultStatic" style="position: absolute; top: 994px; left: 70px; -unity-font-style: bold; font-size: 23px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 160px; height: 20px;"/>
+        <ui:Label text="Label" name="Result" style="position: absolute; top: 994px; left: 205px; -unity-font-style: bold; font-size: 23px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 200px; height: 20px;"/>
+        <ui:Label text="YOUR AREA" name="AREASTATIC" style="position: relative; top: 52%; left: 50%; -unity-font-style: bold; font-size: 23px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 160px; height: 20px; translate: -50% 0%;"/>
+        <ui:Label text="DISCARD PILE" name="DISCARDPILESTATIC" style="position: absolute; top: 33%; left: 8%; -unity-font-style: bold; font-size: 23px; color: rgb(0, 0, 0); -unity-text-align: middle-center; width: 160px; height: 20px;"/>
+    </ui:VisualElement>
+</ui:UXML>

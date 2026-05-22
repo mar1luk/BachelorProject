@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3da0ec6d484a5b7419643ad64fd8055b, type: 3}
+  m_Name: ScorpioHero01
+  m_EditorClassIdentifier: Assembly-CSharp::Card
+  card_id: 48
+  card_name: Scorpius
+  normal_description: Steal enemy hero card.
+  effect_description: 
+  normal_min_value: 8
+  upgraded_min_value: 7
+  type: 1
+  element: 2
+  sign: 7
+  model: {fileID: 2254175976093735610, guid: 69d979b67588fb247a53cf55774231e8, type: 3}
+  ability_type: 12

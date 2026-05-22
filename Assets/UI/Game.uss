@@ -1,0 +1,35 @@
+:root {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+}
+
+.shared_elements {
+    position: absolute;
+    translate: -50% -50%;
+    flex-direction: row;
+    align-items: center;
+    right: 10%;
+    top: 50%;
+}
+
+.deck {
+    width: 120px;
+    height: 170px;
+}
+
+.slots {
+    position: absolute;
+    width: 420px;
+    height: 50px;
+    flex-direction: column;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url("project://database/Assets/Fonts/OstrichSans-Heavy.otf?fileID=12800000&guid=784681f59e2773342a48d315e599aa38&type=3#OstrichSans-Heavy");
+    font-size: 45px;
+    color: rgb(255, 255, 255);
+}
+
+.unity-label {
+    -unity-font-definition: url("project://database/Assets/Fonts/OstrichSans-Heavy.otf?fileID=12800000&guid=784681f59e2773342a48d315e599aa38&type=3#OstrichSans-Heavy");
+}

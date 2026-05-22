@@ -1,0 +1,85 @@
+:root {
+    background-color: rgb(106, 102, 102);
+}
+
+.screen {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.screen--active {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.unity-button {
+    flex-grow: 1;
+    align-items: center;
+    align-content: center;
+    margin-top: 10px;
+    margin-right: 10px;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    margin-bottom: 10px;
+    justify-content: center;
+    align-self: center;
+    flex-shrink: 1;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    margin-left: 10px;
+    font-size: 20px;
+    -unity-font-definition: url("project://database/Assets/Fonts/OstrichSans-Heavy.otf?fileID=12800000&guid=784681f59e2773342a48d315e599aa38&type=3#OstrichSans-Heavy");
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    -unity-text-outline-color: rgb(0, 255, 63);
+    color: rgb(0, 0, 0);
+    background-color: rgb(152, 147, 147);
+    -unity-slice-left: 0;
+    -unity-slice-top: 0;
+    -unity-slice-right: 0;
+    -unity-slice-bottom: 0;
+    -unity-slice-scale: 1px;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+    width: 500px;
+    height: auto;
+    max-height: 125px;
+}
+
+.unity-button:hover {
+    background-color: rgb(152, 147, 147);
+    scale: 1.1 1.1;
+    transition-property: scale;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+}
+
+.unity-button:active {
+    background-color: rgb(207, 100, 91);
+}
+
+.unity-label {
+    font-size: 25px;
+    -unity-font-style: bold;
+    color: rgb(0, 0, 0);
+    -unity-font-definition: url("project://database/Assets/Fonts/OstrichSans-Heavy.otf?fileID=12800000&guid=784681f59e2773342a48d315e599aa38&type=3#OstrichSans-Heavy");
+}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3da0ec6d484a5b7419643ad64fd8055b, type: 3}
+  m_Name: LeoHero02
+  m_EditorClassIdentifier: Assembly-CSharp::Cards.CardSO
+  card_id: 37
+  card_name: Solkaris
+  normal_description: Destroy an enemy hero card.
+  effect_description: 
+  normal_min_value: 9
+  upgraded_min_value: 7
+  type: 1
+  element: 1
+  sign: 4
+  model: {fileID: 943631814593780139, guid: 0aca1d4ebad1a70429c5e2e5b80e93fb, type: 3}
+  ability_type: 13
